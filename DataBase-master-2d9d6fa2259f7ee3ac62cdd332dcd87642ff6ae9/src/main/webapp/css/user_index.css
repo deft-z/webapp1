@@ -1,0 +1,252 @@
+/* 购物系统样式 */
+
+.shopping-header {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%) !important;
+    box-shadow: 0 2px 8px rgba(255, 107, 53, 0.2);
+}
+
+.shopping-header .logo-section h1 {
+    color: #fff;
+}
+
+.shopping-header .logo-section svg {
+    color: #fff;
+}
+
+.shopping-header .main-nav a {
+    color: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.shopping-header .main-nav a:hover,
+.shopping-header .main-nav a.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.shopping-header .user-section .username {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.shopping-header .logout-btn {
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+.shopping-header .logout-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* 购物容器 */
+.shopping-container {
+    padding: 0;
+}
+
+/* 顶部 Hero 区域 */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* 功能特性网格 */
+.features-section {
+    padding: 40px 20px;
+    background: #f8f9fa;
+    margin-bottom: 40px;
+}
+
+.features-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    color: #333;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.feature-icon svg {
+    color: white;
+}
+
+.feature-card h3 {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.feature-card p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+}
+
+/* 推荐促销区域 */
+.promotion-section {
+    padding: 40px 20px;
+    background: white;
+    margin-bottom: 40px;
+}
+
+.promotion-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    color: #333;
+}
+
+.promotion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.promo-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    padding: 30px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.promo-card:hover {
+    transform: translateY(-5px);
+}
+
+.promo-badge {
+    position: absolute;
+    top: 15px;
+    right: -40px;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 5px 30px;
+    transform: rotate(45deg);
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.promo-content h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.promo-content p {
+    font-size: 0.95em;
+    opacity: 0.9;
+}
+
+/* 信息区域 */
+.info-section {
+    padding: 40px 20px;
+    background: #f8f9fa;
+    margin-bottom: 40px;
+}
+
+.info-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    color: #333;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-item {
+    background: white;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border-left: 4px solid #FF6B35;
+}
+
+.info-item h4 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.info-item p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 1.8em;
+    }
+
+    .hero-content p {
+        font-size: 1em;
+    }
+
+    .features-grid,
+    .promotion-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card,
+    .promo-card,
+    .info-item {
+        padding: 20px;
+    }
+}

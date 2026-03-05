@@ -1,0 +1,261 @@
+/* 用户商品浏览界面样式 - 无图片设计 */
+/* 购物系统 header 样式 */
+.shopping-header {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%) !important;
+    box-shadow: 0 2px 8px rgba(255, 107, 53, 0.2);
+}
+
+.shopping-header .logo-section h1 {
+    color: #fff;
+}
+
+.shopping-header .logo-section svg {
+    color: #fff;
+}
+
+.shopping-header .main-nav a {
+    color: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.shopping-header .main-nav a:hover,
+.shopping-header .main-nav a.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.shopping-header .user-section .username {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.shopping-header .logout-btn {
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+.shopping-header .logout-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.products-container {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #FF6B35;
+    padding-bottom: 20px;
+}
+
+.header-info h2 {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.header-info p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar input {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 250px;
+    font-size: 0.95em;
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: #FF6B35;
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+/* 商品网格 */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-color: #FF6B35;
+}
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #FF6B35;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    font-weight: bold;
+}
+
+.product-name {
+    font-size: 1.4em;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.product-meta {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 0.85em;
+    color: #999;
+}
+
+.product-description {
+    color: #666;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 20px;
+}
+
+.product-price {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #FF6B35;
+}
+
+.add-to-cart {
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+/* 空状态 */
+.empty-state {
+    text-align: center;
+    padding: 100px 0;
+    color: #999;
+}
+
+.empty-state p {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+/* 分页控件样式 */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0 20px 0;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pagination .page-link {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 0 3px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    color: #333;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    min-width: 40px;
+    text-align: center;
+}
+
+.pagination .page-link:hover {
+    background-color: #f5f5f5;
+    border-color: #FF6B35;
+    color: #FF6B35;
+}
+
+.pagination .page-link.current {
+    background-color: #FF6B35;
+    border-color: #FF6B35;
+    color: white;
+    font-weight: bold;
+}
+
+.pagination .page-link.disabled {
+    color: #999;
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.pagination-info {
+    text-align: center;
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 20px;
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .products-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    
+    .search-bar {
+        width: 100%;
+    }
+    
+    .search-bar input {
+        flex: 1;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .pagination {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .pagination .page-link {
+        margin: 2px;
+    }
+}
